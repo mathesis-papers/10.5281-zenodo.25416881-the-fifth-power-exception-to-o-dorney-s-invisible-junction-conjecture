@@ -5,13 +5,15 @@
 We refute Evan M. O'Dorney's Conjecture 4.7 in arXiv:2611.01029v1 (§4.2, p. 16, equation (4.2)) by showing that its fifth-power junction determinant at index four vanishes precisely for the recurrence coefficients (a,b) = (3m,3m²) with nonzero integral m. The Cauchy–Binet formula and total nonnegativity rule out zeros for b < 0 at every exponent. A reduction to univariate polynomials gives a computer-assisted classification for every exponent k ≤ 20. Assuming O'Dorney's Exercises 4.1 and 4.6, the fourth junction disappears and the adjacent patches merge for positive m and all sufficiently large recurrence indices.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25416882](https://doi.org/10.5281/zenodo.25416882)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25416881](https://doi.org/10.5281/zenodo.25416881)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [odorney-pade-conjecture-4-7](https://mathesis-omega-research.apps.chrono-ai.fun/papers/odorney-pade-conjecture-4-7?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The fifth-power exception to O'Dorney's invisible-junction conjecture. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/odorney-pade-conjecture-4-7?version=3
+Haobo Ma, Wenlin Zhang (2026). The fifth-power exception to O'Dorney's invisible-junction conjecture. Mathesis, version 3. https://doi.org/10.5281/zenodo.25416882
 
 ## Statement progress
 
