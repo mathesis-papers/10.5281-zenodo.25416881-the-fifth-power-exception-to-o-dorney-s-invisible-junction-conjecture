@@ -1,0 +1,142 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The fifth-power exception to O'Dorney's invisible-junction conjecture},pdfauthor={Haobo Ma and Wenlin Zhang},pdfsubject={Two-point Pade approximation and continued fractions. CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The fifth-power exception to O'Dorney's invisible-junction conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore, Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We refute Evan M. O'Dorney's Conjecture~4.7 in arXiv:2611.01029v1 (\S4.2, p.~16, equation~(4.2)) by showing that its fifth-power junction determinant at index four vanishes precisely for the recurrence coefficients \((a,b)=(3m,3m^2)\) with nonzero integral \(m\). The Cauchy--Binet formula and total nonnegativity rule out zeros for \(b<0\) at every exponent. A reduction to univariate polynomials gives a computer-assisted classification for every exponent \(k\le20\). Assuming O'Dorney's Exercises~4.1 and~4.6, the fourth junction disappears and the adjacent patches merge for positive \(m\) and all sufficiently large recurrence indices.
+\end{abstract}
+
+\section{The fifth-power zero}
+
+O'Dorney~\cite{odorney} uses two-point Pad\'e approximation to explain how the continued fraction of a power of a recurrence ratio splits into growing periodic patches. His Conjecture~4.7 predicts that the one-root contact determinant vanishes only in a particular fourth-power case. The next power already gives a second family. We first compute its one-entry determinant and then reduce the other determinants to univariate polynomials.
+
+Let \(a,b\) be nonzero integers with \(D=a^2+4b>0\), and set
+\[
+ h(x)=x^2-ax-b,\qquad \alpha=(a+\sqrt D)/2,\qquad \gamma=(a-\sqrt D)/2.
+\]
+For integers \(k\ge2\) and \(1\le i<k\), put \(d=k-i\). Write \([x^j]f\) for the coefficient of \(x^j\) in \(f\), with value zero outside its degree range. Define
+\[
+ \beta_j=[x^{2i-j}]h(x)^{i-1}(x-\alpha)^2,
+ \qquad \Upsilon_{k,i}(\alpha)=\det(\beta_{i+c-r})_{0\le r,c<d}.
+\]
+Conjecture~4.7 says that \(\Upsilon_{k,i}(\alpha)=0\) implies \(k=4\), \(i=3\), and \(a^2=b\).
+
+\begin{theorem}\label{thm:main}
+With these hypotheses,
+\[
+ \Upsilon_{4,3}(\alpha)=-4\alpha(a^2-b),\qquad
+ \Upsilon_{5,4}(\alpha)=5a\alpha(a^2-3b).
+\]
+The second determinant vanishes exactly when \((a,b)=(3m,3m^2)\) for \(m\in\mathbb Z\setminus\{0\}\). In particular, \(a=b=3\) refutes the conjecture.
+\end{theorem}
+
+\begin{proof}
+For \(k=i+1\) the determinant is \([x^i]h^{i-1}(x-\alpha)^2\). The coefficients of degrees \(1,2,3\) in \(h^2\) are \(2ab,a^2-2b,-2a\), so at \(i=3\) the coefficient is
+\[
+ 2ab-2\alpha(a^2-2b)-2a\alpha^2=-4\alpha(a^2-b).
+\]
+The coefficients of degrees \(2,3,4\) in \(h^3\) are \(3b^2-3a^2b,6ab-a^3,3a^2-3b\). Thus at \(i=4\) the coefficient is
+\[
+ 3b^2-3a^2b-2\alpha(6ab-a^3)+3\alpha^2(a^2-b)=5a\alpha(a^2-3b).
+\]
+Both simplifications use \(\alpha^2=a\alpha+b\). Since \(b\ne0\), the root \(\alpha\) is nonzero. The second identity therefore vanishes exactly when \(a^2=3b\). This forces \(3\mid a\), and the stated pairs conversely satisfy the equality and have \(D=21m^2>0\).
+\end{proof}
+
+\section{A univariate reduction and low-degree classification}
+
+\begin{proposition}\label{prop:reduction}
+For every \(1\le i<k\) there is a polynomial \(N_{k,i}\in\mathbb Z[w]\) of degree at most \(\lfloor(i-1)d/2\rfloor\) such that, for \(w=b/a^2\),
+\[
+ \Upsilon_{k,i}(\alpha)=\alpha^d a^{(i-1)d}N_{k,i}(w).
+\]
+If \(b<0\), then \(\Upsilon_{k,i}(\alpha)\ne0\) for every \(k,i\). Also, \(\Upsilon_{k,1}(\alpha)=k(-\alpha)^{k-1}\) for every \(k\ge2\).
+\end{proposition}
+
+\begin{proof}
+Work first with indeterminates \(u,v\) in place of the two roots. Let \(F(u,v)\) be the same determinant, formed from \((x-u)^{i+1}(x-v)^{i-1}\). Its coefficient \(\beta_j\) is \((-1)^j\) times the elementary symmetric polynomial of degree \(j\) in the list consisting of \(i+1\) copies of \(u\) and \(i-1\) copies of \(v\). In each nonzero determinant product the indices \(j\) sum to \(id\). Each monomial uses at most \(i-1\) copies of \(v\) from each factor, hence \(u^d\) divides \(F(u,v)\).
+
+Complementing the subset of roots in each elementary symmetric polynomial gives
+\[
+ \beta_{2i-j}(u,v)=u^{i+1}v^{i-1}(uv)^{-j}\beta_j(v,u).
+\]
+This also holds when both coefficients are zero. Transpose the determinant and apply the identity with \(j=i+c-r\). The sum of the indices in every determinant product is still \(id\), so \(F(u,v)=(u/v)^d F(v,u)\). Hence \(F(u,v)/u^d\) is an integral symmetric homogeneous polynomial of degree \((i-1)d\). Write it in \(u+v\) and \(-uv\), of weights one and two, and substitute \(u=\alpha,v=\gamma\). This gives the asserted form.
+
+If \(b<0\), the roots have a common sign \(s\in\{-1,1\}\). Write \(z_1,\dots,z_{2i}\) for the positive absolute values in the root list, and let \(S\) be the \(k\)-by-\(k\) matrix with ones on the first superdiagonal and zeros elsewhere. After removing the common sign factor \((-s)^{id}\), the determinant is the minor of \(\prod_{j=1}^{2i}(I+z_j S)\) with rows \(0,\dots,d-1\) and columns \(i,\dots,i+d-1\). Every minor of each upper bidiagonal factor is nonnegative, because any nonzero permutation term matches rows and columns in order. In the Cauchy--Binet sum, one positive term shifts the entire set of indices right by one for each of the first \(i\) factors and keeps it fixed for the rest. The minor is therefore positive.
+
+For \(i=1\) the matrix is tridiagonal with diagonal \(-2\alpha\), superdiagonal \(\alpha^2\) and subdiagonal \(1\). The order-\(n\) determinants satisfy \(T_n=-2\alpha T_{n-1}-\alpha^2T_{n-2}\), with \(T_0=1\) and \(T_1=-2\alpha\), so \(T_n=(n+1)(-\alpha)^n\).
+\end{proof}
+
+\begin{corollary}\label{cor:classification}
+For \(2\le k\le5\), the only zeros are \((k,i,w)=(4,3,1)\) and \((5,4,1/3)\). An exact finite calculation yields the same classification for \(2\le k\le20\).
+\end{corollary}
+
+\begin{proof}
+The first-index formula and the two one-entry identities leave four entries through degree five. With \(a=1\), write \(t=\alpha\), so \(t^2=t+w\). For \(i=2\) the coefficients \(\beta_1,\dots,\beta_4\) are \(-2t-1,3t,2tw-t^2,-wt^2\). For \(i=3\), the coefficients \(\beta_2,\beta_3,\beta_4\) are \(5t+1-w,4t(w-1),w-w^2+t(1-6w)\). Substituting these in the indicated determinants gives
+\[
+\begin{array}{c|l|l}
+(k,i)&\Upsilon_{k,i}(t)&N_{k,i}(w)\\ \hline
+(3,2)&\beta_2&3\\
+(4,2)&\beta_2^2-\beta_1\beta_3&4w+6\\
+(5,2)&\beta_2^3-2\beta_1\beta_2\beta_3+\beta_3^2+\beta_4(\beta_1^2-\beta_2)&15w+10\\
+(5,3)&\beta_3^2-\beta_2\beta_4&15w^2+10.
+\end{array}
+\]
+None vanishes for \(w>-1/4\).
+
+For the finite calculation, form the determinant in \(\mathbb Z[t]\) with roots \(t,1-t\) and divide by \(t^d\). Reduce that quotient by the monic relation \(t^2-t-w=0\) in \(\mathbb Z[w][t]\). Proposition~\ref{prop:reduction} gives the constant remainder \(N_{k,i}(w)\). Factoring over \(\mathbb Q\) and retaining the linear-factor roots with \(w\ne0\) and \(w>-1/4\) yields the two triples above. The script \texttt{verify.py} in the source archive performs this calculation for all \(1\le i<k\le20\).
+\end{proof}
+
+O'Dorney reports checking \(k\le20\) and finding no further invisible junctions \cite[p.~16]{odorney}. Our classification agrees with that observation for \(b=\pm1\). For \(b=-1\) there are no zeros in any degree by Proposition~\ref{prop:reduction}. For \(b=1\) and \(k\le20\), the only zeros occur at \((k,i)=(4,3)\) with \(a=\pm1\), since \(a^2=3\) has no integral solution.
+
+\section{Conditional consequences for continued fractions}
+
+\begin{corollary}\label{cor:patches}
+Assume O'Dorney's Exercises~4.1 and~4.6, stated without proof in \cite[pp.~15--16, see also \S1.2, p.~5]{odorney}. For each positive integer \(m\), let \(u_0=0\), \(u_1=1\), and \(u_{n+2}=3m u_{n+1}+3m^2 u_n\). For all sufficiently large \(n\), \((u_{n+1}/u_n)^5\) has a normalization with an empty fourth junction and identical adjacent patch words. For the same recurrence, \((u_{n+1}/u_n)^6\) has a monster term of size comparable to \(((5+\sqrt{21})/2)^n\).
+\end{corollary}
+
+\begin{proof}
+The ordinary determinant \(\Delta_{k,i}(a,b)\) uses the coefficients \(c_j=[x^{2i-j}]h(x)^i\) in place of \(\beta_j\) \cite[Lemma~2.1]{odorney}. Set \(\Delta_{k,k}=1\). For \((a,b)=(3,3)\), its values at \(k=5\), ordered by \(i=0,\dots,5\), are
+\[
+ (1,171,1296,1701,-189,1).
+\]
+These follow by expanding the Toeplitz minors, for instance \(\Delta_{5,3}=\det\bigl(\begin{smallmatrix}27&-54\\18&27\end{smallmatrix}\bigr)=1701\). Under \((a,b)\mapsto(ma,m^2b)\), each \(c_j\) acquires a factor of \(m^j\), so each determinant acquires \(m^{i(k-i)}\). They thus remain nonzero on the whole positive family. Here \(b\mid a^2\), \(D=21m^2\) is nonsquare, and the ratio \(\alpha/\gamma=-(5+\sqrt{21})/2\) is an irrational algebraic unit. By the assumed Exercise~4.1(b) the patch decomposition exists. Theorem~\ref{thm:main} gives \(\Upsilon_{5,4}=0\), so the assumed Exercise~4.6 yields the merger. For the sixth power, the family satisfies \(a^2/b=3\), the last row of O'Dorney's Table~1. Its ordinary determinant \(\Delta_{6,3}\) vanishes, and the assumed Exercise~4.1(a) gives the displayed growth rate.
+\end{proof}
+
+Under the same assumptions, take \((a,b)=(m,m^2)\) with \(m>0\) integral. The ordinary determinants for \(k=4\) at \((1,1)\) are \((1,-3,5,5,1)\). Here \(D=5m^2\), \(b\mid a^2\) and \(\alpha/\gamma=-(3+\sqrt5)/2\). Scaling and Theorem~\ref{thm:main} give nonzero ordinary determinants and \(\Upsilon_{4,3}=0\). Thus Exercises~4.1(b) and~4.6 would give an empty third junction between equal patches for large \(n\), as in O'Dorney's Fibonacci example \cite[equation~(4.1)]{odorney}. The general question of junction lengths \cite[Question~4.8]{odorney} remains open here.
+
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S1/Depth/ContinuedFractions/ODorneyPadeJunctionRefutation.lean\#L71}{\texttt{ODorneyPadeJunctionRefutation.result}}
+proves the negation of the conjectured determinant implication using \((a,b,k,i)=(3,3,5,4)\). Theorem~\ref{thm:main}, Proposition~\ref{prop:reduction} and the classification for \(k\le5\) have written proofs. The extension to \(6\le k\le20\) uses exact polynomial arithmetic. Corollary~\ref{cor:patches} depends on the two unproved exercises.
+
+\begin{thebibliography}{9}
+\bibitem{odorney} Evan M. O'Dorney, \emph{Two-point Pad\'e approximation and patterns in continued fractions for \((F_{n+1}/F_n)^k\)}, arXiv:2611.01029v1 (2026).
+\url{https://arxiv.org/abs/2611.01029v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

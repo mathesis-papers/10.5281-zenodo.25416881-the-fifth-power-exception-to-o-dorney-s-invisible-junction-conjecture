@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 66823,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "1c495389800a0f67c1bf3eac4f046372d32a58dccbc8ae160885bae85551ab9b",
+      "sha256": "1c495389800a0f67c1bf3eac4f046372d32a58dccbc8ae160885bae85551ab9b"
+    },
+    "source": {
+      "bytes": 8115,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "a88cb93250900d7759debd8a24844d57e7025bae73bf66113c473cd2dd4099a8",
+      "sha256": "a88cb93250900d7759debd8a24844d57e7025bae73bf66113c473cd2dd4099a8"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We refute Evan M. O'Dorney's Conjecture 4.7 in arXiv:2611.01029v1 (§4.2, p. 16, equation (4.2)) by showing that its fifth-power junction determinant at index four vanishes precisely for the recurrence coefficients (a,b) = (3m,3m²) with nonzero integral m. The Cauchy–Binet formula and total nonnegativity rule out zeros for b < 0 at every exponent. A reduction to univariate polynomials gives a computer-assisted classification for every exponent k ≤ 20. Assuming O'Dorney's Exercises 4.1 and 4.6, the fourth junction disappears and the adjacent patches merge for positive m and all sufficiently large recurrence indices.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "415b701de688bfbb9542c8583b0b16be1608eea8",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S1/Depth/ContinuedFractions/ODorneyPadeJunctionRefutation.lean#L71"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 66823,
+      "sha256": "1c495389800a0f67c1bf3eac4f046372d32a58dccbc8ae160885bae85551ab9b",
+      "url": "/api/v1/collected-papers/odorney-pade-conjecture-4-7/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T12:01:33.281673796Z",
+    "record": "odorney-pade-conjecture-4-7",
+    "repository_name": "10.5281-zenodo.25416881-the-fifth-power-exception-to-o-dorney-s-invisible-junction-conjecture",
+    "source": {
+      "bytes": 8115,
+      "sha256": "a88cb93250900d7759debd8a24844d57e7025bae73bf66113c473cd2dd4099a8",
+      "url": "/api/v1/collected-papers/odorney-pade-conjecture-4-7/files/source?version=3"
+    },
+    "title": "The fifth-power exception to O'Dorney's invisible-junction conjecture",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T12:01:33.281673796Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "odorney-pade-conjecture-4-7"
+  }
+}

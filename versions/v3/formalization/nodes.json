@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:odorney-pade-conjecture-4-7:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "415b701de688bfbb9542c8583b0b16be1608eea8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S1/Depth/ContinuedFractions/ODorneyPadeJunctionRefutation.lean#L71"
+      },
+      "lineage": "collected:odorney-pade-conjecture-4-7:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "odorney-pade-conjecture-4-7",
+      "scope": "in_scope",
+      "statement": "With these hypotheses,\n\\[\n \\Upsilon_{4,3}(\\alpha)=-4\\alpha(a^2-b),\\qquad\n \\Upsilon_{5,4}(\\alpha)=5a\\alpha(a^2-3b).\n\\]\nThe second determinant vanishes exactly when \\((a,b)=(3m,3m^2)\\) for \\(m\\in\\mathbb Z\\setminus\\{0\\}\\). In particular, \\(a=b=3\\) refutes the conjecture.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The fifth-power exception to O'Dorney's invisible-junction conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "odorney-pade-conjecture-4-7"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:odorney-pade-conjecture-4-7:3:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "415b701de688bfbb9542c8583b0b16be1608eea8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S1/Depth/ContinuedFractions/ODorneyPadeJunctionRefutation.lean#L71"
+      },
+      "lineage": "collected:odorney-pade-conjecture-4-7:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "odorney-pade-conjecture-4-7",
+      "scope": "in_scope",
+      "statement": "For every \\(1\\le i<k\\) there is a polynomial \\(N_{k,i}\\in\\mathbb Z[w]\\) of degree at most \\(\\lfloor(i-1)d/2\\rfloor\\) such that, for \\(w=b/a^2\\),\n\\[\n \\Upsilon_{k,i}(\\alpha)=\\alpha^d a^{(i-1)d}N_{k,i}(w).\n\\]\nIf \\(b<0\\), then \\(\\Upsilon_{k,i}(\\alpha)\\ne0\\) for every \\(k,i\\). Also, \\(\\Upsilon_{k,1}(\\alpha)=k(-\\alpha)^{k-1}\\) for every \\(k\\ge2\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The fifth-power exception to O'Dorney's invisible-junction conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "odorney-pade-conjecture-4-7"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:odorney-pade-conjecture-4-7:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "415b701de688bfbb9542c8583b0b16be1608eea8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S1/Depth/ContinuedFractions/ODorneyPadeJunctionRefutation.lean#L71"
+      },
+      "lineage": "collected:odorney-pade-conjecture-4-7:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "odorney-pade-conjecture-4-7",
+      "scope": "in_scope",
+      "statement": "For \\(2\\le k\\le5\\), the only zeros are \\((k,i,w)=(4,3,1)\\) and \\((5,4,1/3)\\). An exact finite calculation yields the same classification for \\(2\\le k\\le20\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The fifth-power exception to O'Dorney's invisible-junction conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "odorney-pade-conjecture-4-7"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:odorney-pade-conjecture-4-7:3:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "415b701de688bfbb9542c8583b0b16be1608eea8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S1/Depth/ContinuedFractions/ODorneyPadeJunctionRefutation.lean#L71"
+      },
+      "lineage": "collected:odorney-pade-conjecture-4-7:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "odorney-pade-conjecture-4-7",
+      "scope": "in_scope",
+      "statement": "Assume O'Dorney's Exercises~4.1 and~4.6, stated without proof in \\cite[pp.~15--16, see also \\S1.2, p.~5]{odorney}. For each positive integer \\(m\\), let \\(u_0=0\\), \\(u_1=1\\), and \\(u_{n+2}=3m u_{n+1}+3m^2 u_n\\). For all sufficiently large \\(n\\), \\((u_{n+1}/u_n)^5\\) has a normalization with an empty fourth junction and identical adjacent patch words. For the same recurrence, \\((u_{n+1}/u_n)^6\\) has a monster term of size comparable to \\(((5+\\sqrt{21})/2)^n\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The fifth-power exception to O'Dorney's invisible-junction conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "odorney-pade-conjecture-4-7"
+    }
+  ]
+}

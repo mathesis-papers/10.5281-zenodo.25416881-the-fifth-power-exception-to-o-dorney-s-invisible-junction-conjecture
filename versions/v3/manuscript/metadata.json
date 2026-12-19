@@ -1,0 +1,23 @@
+{
+  "id": "odorney-pade-conjecture-4-7",
+  "revision": 3,
+  "problem_ids": [
+    "odorney-pade-conjecture-4-7"
+  ],
+  "topic": "Zeros of O'Dorney's two-point Padé junction determinant",
+  "title": "The fifth-power exception to O'Dorney's invisible-junction conjecture",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We refute Evan M. O'Dorney's Conjecture 4.7 in arXiv:2611.01029v1 (§4.2, p. 16, equation (4.2)) by showing that its fifth-power junction determinant at index four vanishes precisely for the recurrence coefficients (a,b) = (3m,3m²) with nonzero integral m. The Cauchy–Binet formula and total nonnegativity rule out zeros for b < 0 at every exponent. A reduction to univariate polynomials gives a computer-assisted classification for every exponent k ≤ 20. Assuming O'Dorney's Exercises 4.1 and 4.6, the fourth junction disappears and the adjacent patches merge for positive m and all sufficiently large recurrence indices.",
+  "summary": "The Lean declaration ODorneyPadeJunctionRefutation.result proves the negation of the conjectured determinant implication using (a,b,k,i) = (3,3,5,4). Written proofs give the general polynomial reduction, nonvanishing for b < 0, and the classification through degree five. Exact rational-root computations extend the classification through exponent 20. The continued-fraction consequences are conditional on Exercises 4.1 and 4.6, stated without proof by O'Dorney.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S1/Depth/ContinuedFractions/ODorneyPadeJunctionRefutation.lean#L71"
+}

@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25416881-the-fifth-power-exception-to-o-dorney-s-invisible-junction-conjecture/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25416881-the-fifth-power-exception-to-o-dorney-s-invisible-junction-conjecture/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25416881-the-fifth-power-exception-to-o-dorney-s-invisible-junction-conjecture",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25416881-the-fifth-power-exception-to-o-dorney-s-invisible-junction-conjecture/",
+  "slides": [],
+  "version": 3,
+  "visualizations": [],
+  "work": "odorney-pade-conjecture-4-7"
+}
